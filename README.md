@@ -1,4 +1,4 @@
-### Hi there, I'm [Your Name] 👋
+### Hi there, I'm Niya 👋
 
 I'm a Class 12 Computer Science & Mathematics student learning software development, problem-solving, and version control.
 
